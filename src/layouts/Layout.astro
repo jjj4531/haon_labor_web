@@ -20,7 +20,7 @@ interface Props {
   noindex?: boolean;
   /** 홈 다음부터의 경로. BreadcrumbList 구조화 데이터로 출력됩니다. */
   breadcrumbs?: Crumb[];
-  /** FAQPage 구조화 데이터. 화면의 <Faq items={...}>와 같은 배열을 넘기세요. */
+  /** FAQPage 구조화 데이터. 화면에 실제로 보이는 FAQ와 같은 배열만 넘기세요. */
   faq?: { q: string; a: string }[];
 }
 

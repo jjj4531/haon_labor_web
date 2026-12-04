@@ -1,28 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { url } from '../utils/url';
-import Faq from '../components/Faq.astro';
 
 const breadcrumbs = [{ name: '사업주 문의', path: '/employer-inquiry' }];
-
-const faq = [
-  {
-    q: "직원을 채용하면 4대보험 신고는 언제까지 해야 하나요?",
-    a: "국민연금·건강보험·고용보험·산재보험 자격취득 신고는 입사일이 속한 달의 다음 달 15일까지 해야 합니다. 퇴사자의 자격상실 신고도 같은 기준으로 처리하며, 하온 노동법률사무소가 취득·상실 신고를 대행합니다.",
-  },
-  {
-    q: "5인 미만 사업장도 근로계약서를 꼭 써야 하나요?",
-    a: "네. 직원 수와 관계없이 임금, 근로시간, 휴일 등 근로조건을 서면으로 작성해 교부해야 합니다. 작성·교부하지 않으면 500만원 이하의 벌금에 처할 수 있습니다.",
-  },
-  {
-    q: "취업규칙은 언제부터 만들어야 하나요?",
-    a: "상시 근로자 10명 이상 사업장은 취업규칙을 작성해 고용노동부에 신고해야 하며, 신고하지 않으면 500만원 이하의 과태료가 부과될 수 있습니다. 최신 법령을 반영해 작성·변경 신고를 도와드립니다.",
-  },
-  {
-    q: "급여대행은 어떤 업무를 해주나요?",
-    a: "주휴·연장·야간·휴일 수당 등 각종 수당을 반영해 급여를 계산하고 급여명세서를 발급하며, 퇴직금을 정확히 계산해 임금체불 위험을 관리합니다.",
-  },
-];
 
 ---
 
@@ -31,7 +11,6 @@ const faq = [
   description="부산 노무사의 사업주 인사노무 서비스: 4대보험 취득·상실 신고, 급여대행, 근로계약서·취업규칙 작성, 노동위원회·노동청 사건 대응, 고용지원금 신청까지 대표 공인노무사가 지원합니다."
   keywords="부산 노무사, 노무 자문, 4대보험 신고 대행, 급여대행, 근로계약서 작성, 취업규칙 신고, 노동사건 대응, 고용지원금, 사업주 노무사 상담"
   breadcrumbs={breadcrumbs}
-  faq={faq}
 >
 
   <!-- Page header -->
@@ -42,7 +21,7 @@ const faq = [
         <span class="mx-2">/</span>
         <span>사업주 문의</span>
       </div>
-      <h1 class="text-4xl font-black">사업주 인사노무 서비스 <span class="block text-xl md:text-2xl font-bold text-gold-400 mt-2">4대보험·급여대행·노무 자문</span></h1>
+      <h1 class="text-4xl font-black">사업주 인사노무 서비스</h1>
       <p class="mt-3 text-gray-300 max-w-xl">
         기업 성장을 위한 전문적인 인사노무 관리 서비스를 제공합니다
       </p>
@@ -185,5 +164,4 @@ const faq = [
       </div>
     </div>
   </section>
-  <Faq items={faq} title="사업주 노무 자문 자주 묻는 질문" />
 </Layout>
