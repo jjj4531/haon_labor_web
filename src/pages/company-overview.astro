@@ -1,12 +1,16 @@
-﻿---
+---
 import Layout from '../layouts/Layout.astro';
 import { url } from '../utils/url';
+
+const breadcrumbs = [{ name: '대표 인사말', path: '/company-overview' }];
+
 ---
 
 <Layout
-  title="대표 인사말"
-  description="하온 노동법률사무소 대표 노무사 인사말 및 사무소 소개"
-  keywords="하온노동법률사무소, 산재전문노무사, 대표노무사, 부산노무사, 산재전문가"
+  title="대표 공인노무사 정성우 인사말 - 부산 노무사"
+  description="하온 노동법률사무소 대표 공인노무사 정성우. 노무법인 더보상 부산경남지사·경북구미지사, 창원지방법원 민사조정위원. 부산에서 근로자와 사업주 양측의 노동 사건을 수행합니다."
+  keywords="부산 노무사, 대표 공인노무사, 정성우 노무사, 하온 노동법률사무소, 부산 노동법률 상담"
+  breadcrumbs={breadcrumbs}
 >
 
   <!-- Page header -->

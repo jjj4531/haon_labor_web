@@ -1,9 +1,42 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Faq from '../components/Faq.astro';
 import { url } from '../utils/url';
+import { BUSINESS } from '../data/business';
+
+const faq = [
+  {
+    q: '부산에서 노무사 상담은 어디서 받을 수 있나요?',
+    a: `하온 노동법률사무소는 ${BUSINESS.addressDisplay}(부산 지하철 덕천역 1번 출구 도보 약 5분)에 있는 공인노무사 사무소입니다. 평일 09:00–18:00 전화(${BUSINESS.telephoneDisplay}), 카카오톡, 온라인 상담 신청, 예약 방문으로 상담할 수 있습니다.`,
+  },
+  {
+    q: '노무사 상담 비용은 얼마인가요?',
+    a: '근로자 상담은 무료입니다. 사업주 상담은 30분 이내 55,000원의 상담료가 있습니다. 사건을 맡기실 경우 수임료는 사안과 범위에 따라 상담 후 안내하며, 산재 사건은 승인된 경우에만 수수료가 발생하는 성공보수제로 진행합니다.',
+  },
+  {
+    q: '부당해고를 당하면 어떻게 해야 하나요?',
+    a: '상시 근로자 5명 이상 사업장이라면 해고된 날부터 3개월 이내에 관할 지방노동위원회에 부당해고 구제신청을 할 수 있습니다. 해고가 부당하다고 인정되면 복직과 해고 기간의 임금 상당액, 또는 복직 대신 금전보상을 받을 수 있습니다.',
+  },
+  {
+    q: '밀린 월급이나 퇴직금을 받지 못했을 때는 어떻게 하나요?',
+    a: '퇴직하면 사업주는 원칙적으로 14일 이내에 임금과 퇴직금을 지급해야 합니다. 받지 못했다면 고용노동부(노동청)에 임금체불 진정을 제기할 수 있고, 임금 채권은 3년 이내에 청구해야 합니다. 회사가 도산했거나 지급 능력이 없으면 대지급금 제도로 국가가 일정 범위를 대신 지급합니다.',
+  },
+  {
+    q: '사업주인데 4대보험과 급여 업무를 맡길 수 있나요?',
+    a: '네. 4대보험 취득·상실 신고, 각종 수당과 퇴직금을 반영한 급여 계산·급여명세서 발급, 근로계약서·취업규칙 작성과 검토, 노동위원회·노동청 사건 대응, 고용지원금 신청까지 사업장 상황에 맞춰 대행하고 자문합니다.',
+  },
+  {
+    q: '산재 상담도 받을 수 있나요?',
+    a: '네. 대표 공인노무사가 근골격계 질환, 소음성 난청, 뇌심혈관 질환, 직업성 암 등 산재 신청과 불승인 이의제기, 평균임금 정정을 직접 진행합니다. 산재 분야별 안내는 산재 전문 사이트(산재전문.com)에서 자세히 보실 수 있습니다.',
+  },
+  {
+    q: '부산이 아닌 지역도 상담이 가능한가요?',
+    a: '부산 전 지역과 경남(김해·양산·창원·거제 등), 울산은 전화·카카오톡 상담과 필요 시 출장 상담이 가능하고, 그 밖의 지역도 전화·온라인으로 상담합니다.',
+  },
+];
 ---
 
-<Layout>
+<Layout faq={faq}>
 
   <!-- Hero Section -->
   <section class="relative bg-gradient-to-b from-gold-50 via-white to-white text-neutral-900 overflow-hidden">
@@ -15,11 +48,8 @@ import { url } from '../utils/url';
 
     <div class="max-w-7xl mx-auto px-4 py-24 md:py-32 relative">
       <div class="max-w-4xl mx-auto text-center">
-        <div class="inline-block mb-6 px-4 py-2 bg-gold-50 border border-gold-200/50 rounded-full">
-          <span class="text-gold-700 font-medium text-sm tracking-wide">믿을 수 있는 노동법률 파트너</span>
-        </div>
-
         <h1 class="text-4xl md:text-5xl lg:text-6xl font-black leading-tight mb-6">
+          <span class="inline-block mb-6 px-4 py-2 bg-gold-50 border border-gold-200/50 rounded-full text-gold-700 font-medium text-sm tracking-wide leading-normal">부산 노무사 · 노동법률 상담 | 하온 노동법률사무소</span>
           <span class="block text-neutral-800"><span class="text-gold-600">하</span>늘아래 모든 분들이</span>
           <span class="block mt-1 text-neutral-800"><span class="text-gold-600">온</span>전한 행복을 누릴 수 있도록</span>
         </h1>
@@ -238,6 +268,50 @@ import { url } from '../utils/url';
       </div>
     </div>
   </section>
+
+  <!-- 부산 노동법률 상담 안내 -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="max-w-3xl mb-10">
+        <div class="inline-block px-4 py-1.5 bg-neutral-50 rounded-full mb-3">
+          <span class="text-neutral-600 font-medium text-sm tracking-wide">부산 노동법률 상담</span>
+        </div>
+        <h2 class="text-3xl md:text-4xl font-black text-neutral-900 mb-4">부산 노무사, 하온 노동법률사무소</h2>
+        <p class="text-neutral-600 leading-relaxed">
+          하온 노동법률사무소는 부산 북구 덕천역 인근에 있는 공인노무사 사무소입니다.
+          근로자에게는 부당해고·임금체불·퇴직금·대지급금·산업재해 상담과 사건 대리를,
+          사업주에게는 4대보험·급여대행·근로계약서·취업규칙·노동사건 대응·고용지원금 자문을 대표 공인노무사가 직접 제공합니다.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-neutral-200 p-7 shadow-soft">
+          <h3 class="font-bold text-neutral-900 mb-3">사무소 위치</h3>
+          <p class="text-sm text-neutral-600 leading-relaxed">
+            {BUSINESS.addressDisplay}<br />
+            덕천역 1번 출구 도보 약 5분, 구포시장 공영주차장 도보 2분<br />
+            <a href={url('/location')} class="text-gold-700 font-semibold hover:underline">오시는 길 보기</a>
+          </p>
+        </div>
+        <div class="rounded-2xl border border-neutral-200 p-7 shadow-soft">
+          <h3 class="font-bold text-neutral-900 mb-3">상담 지역</h3>
+          <p class="text-sm text-neutral-600 leading-relaxed">
+            부산 전 지역(북구·사상구·강서구·사하구·해운대구 등)과 경남(김해·양산·창원·거제), 울산은 방문·전화·카카오톡 상담과 필요 시 출장 상담이 가능하며,
+            그 밖의 지역도 전화·온라인으로 상담합니다.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-neutral-200 p-7 shadow-soft">
+          <h3 class="font-bold text-neutral-900 mb-3">상담 시간·비용</h3>
+          <p class="text-sm text-neutral-600 leading-relaxed">
+            평일 09:00–18:00 (토·일·공휴일 휴무), <a href="tel:050713281579" class="text-gold-700 font-semibold hover:underline">{BUSINESS.telephoneDisplay}</a><br />
+            근로자 상담은 무료, 사업주 상담은 30분 이내 55,000원입니다.
+            산재 상담은 <a href="https://산재전문.com" class="text-gold-700 font-semibold hover:underline whitespace-nowrap">산재전문.com</a>에서도 안내합니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Faq items={faq} title="노동법률 상담 자주 묻는 질문" intro="부산 노무사에게 가장 많이 묻는 질문을 정리했습니다. 개별 사안은 상담에서 최신 법령 기준으로 확인해 드립니다." />
 
   <!-- CTA Section -->
   <section class="py-20 bg-white relative overflow-hidden">

@@ -1,2 +1,5 @@
 # SPA fallback for 404
 # /404.html 200
+
+# 이 사이트에 없는 상담 주소 (예전 내부 링크) → 근로자 상담 신청
+/consulting /employee-consulting 301
