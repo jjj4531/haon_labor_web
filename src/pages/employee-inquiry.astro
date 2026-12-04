@@ -1,12 +1,16 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { url } from '../utils/url';
+
+const breadcrumbs = [{ name: '근로자 문의', path: '/employee-inquiry' }];
+
 ---
 
 <Layout
-  title="근로자 문의"
-  description="하온 노동법률사무소 근로자 권익 보호 서비스 - 부당해고, 임금체불, 산업재해 전문 상담"
-  keywords="근로자상담, 부당해고, 임금체불, 퇴직금, 산업재해, 산재신청, 부산노무사"
+  title="부산 근로자 노동 상담 - 부당해고·임금체불·퇴직금·산재"
+  description="부산 노무사의 근로자 상담: 부당해고 구제신청, 임금체불·퇴직금 진정, 대지급금 신청, 산재 신청과 불승인 이의제기까지 대표 공인노무사가 직접 진행합니다. 근로자 상담 무료 ☎ 0507-1328-1579"
+  keywords="부산 노무사, 부당해고 구제신청, 임금체불 상담, 퇴직금 미지급, 대지급금, 체당금, 근로자 상담, 부산 노동법률 상담, 산재 상담"
+  breadcrumbs={breadcrumbs}
 >
 
   <!-- Page header -->

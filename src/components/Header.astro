@@ -1,11 +1,8 @@
 ---
-import { url, base } from '../utils/url';
+import { url, base, normalizePath } from '../utils/url';
 
-const pathname = Astro.url.pathname;
-const active = (path: string) => {
-  const full = url(path);
-  return pathname === full || pathname === full + '/';
-};
+const pathname = normalizePath(Astro.url.pathname);
+const active = (path: string) => pathname === normalizePath(url(path));
 ---
 
 <header class="bg-navy-900 text-white shadow-lg sticky top-0 z-50">

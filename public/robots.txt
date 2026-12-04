@@ -1,41 +1,55 @@
-# 하온 노동법률사무소 robots.txt
-
-# ========================================
-# 주요 검색 엔진 (빠른 크롤링 허용)
-# ========================================
-
-# 구글 검색로봇
-User-agent: Googlebot
-Allow: /
-Crawl-delay: 2
-
-# 네이버 검색로봇
-User-agent: Yeti
-Allow: /
-Crawl-delay: 2
-
-# 다음 검색로봇
-User-agent: Daumoa
-Allow: /
-Crawl-delay: 2
-
-# 빙 검색로봇
-User-agent: Bingbot
-Allow: /
-Crawl-delay: 5
-
-# ========================================
-# 기타 모든 봇 (느린 크롤링)
-# ========================================
+# 하온 노동법률사무소 (https://하온.com) robots.txt
+# 모든 검색엔진과 AI 검색·답변 서비스의 수집을 허용합니다.
 
 User-agent: *
 Allow: /
-Disallow: /temp/
-Disallow: /_astro/
-Crawl-delay: 10
 
-# ========================================
-# Sitemap
-# ========================================
+# 검색엔진
+User-agent: Googlebot
+Allow: /
 
-Sitemap: https://하온.com/sitemap.xml
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI 검색·답변 서비스 (GEO/AEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# 하온.com = xn--zk5bt1z.com
+Sitemap: https://xn--zk5bt1z.com/sitemap.xml

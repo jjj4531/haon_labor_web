@@ -15,12 +15,32 @@ const emailJsConfig = {
     ? import.meta.env.PUBLIC_EMAILJS_TEST_EMPLOYER_TEMPLATE_ID
     : import.meta.env.PUBLIC_EMAILJS_EMPLOYER_TEMPLATE_ID,
 };
+
+const breadcrumbs = [{ name: '사업주 상담 신청', path: '/employer-consulting' }];
+
+const faq = [
+  {
+    q: '상담 비용이 있나요?',
+    a: '사업주 분 상담은 30분 이내의 경우 55,000원의 상담료를 받습니다.',
+  },
+  {
+    q: '5인 미만 사업장인데, 근로계약서를 꼭 써야 하나요?',
+    a: '네. 직원 수와 관계없이 근로계약서를 서면으로 작성하고 교부해야 합니다. 작성하지 않으면 500만원 이하의 벌금에 처할 수 있습니다.',
+  },
+  {
+    q: '취업규칙은 언제부터 만들어야 하나요?',
+    a: '10명 이상 사업장이라면 취업규칙을 작성하여 신고해야 합니다. 그렇지 않으면 500만원 이하의 과태료가 부과될 수 있습니다.',
+  },
+];
+
 ---
 
 <Layout
-  title="사업주 상담 신청"
-  description="하온 노동법률사무소 사업주 상담 - 4대보험, 급여대행, 노동법률 자문, 노동사건 대응, 고용지원금"
-  keywords="사업주상담, 인사노무, 4대보험, 급여대행, 노동법률자문, 부산노무사"
+  title="사업주 노무 상담 신청 - 부산 노무사"
+  description="부산 노무사에게 4대보험, 급여대행, 근로계약서·취업규칙, 노동사건 대응, 고용지원금, 산재 사고 대응 상담을 온라인으로 신청하세요. 영업일 기준 24시간 이내에 연락드립니다."
+  keywords="사업주 노무 상담, 노무사 상담 신청, 4대보험 상담, 급여대행 상담, 근로감독 대응, 부산 노무사"
+  breadcrumbs={breadcrumbs}
+  faq={faq}
 >
 
   <section class="bg-navy-900 text-white py-16">
@@ -277,20 +297,7 @@ const emailJsConfig = {
           <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
             <h3 class="font-bold text-navy-900 mb-5">자주 묻는 질문</h3>
             <div class="space-y-4" id="faq">
-              {[
-                {
-                  q: '상담 비용이 있나요?',
-                  a: '사업주 분 상담은 30분 이내의 경우 55,000원의 상담료를 받습니다.',
-                },
-                {
-                  q: '5인 미만 사업장인데, 근로계약서를 꼭 써야 하나요?',
-                  a: '네. 직원 수와 관계없이 근로계약서를 서면으로 작성하고 교부해야 합니다. 작성하지 않으면 500만원 이하의 벌금에 처할 수 있습니다.',
-                },
-                {
-                  q: '취업규칙은 언제부터 만들어야 하나요?',
-                  a: '10명 이상 사업장이라면 취업규칙을 작성하여 신고해야 합니다. 그렇지 않으면 500만원 이하의 과태료가 부과될 수 있습니다.',
-                },
-              ].map((faq, i) => (
+              {faq.map((faq, i) => (
                 <div class="border-b border-gray-100 pb-4 last:border-0 last:pb-0">
                   <button
                     class="w-full flex items-start justify-between text-left gap-2 text-sm font-semibold text-gray-800 faq-btn"

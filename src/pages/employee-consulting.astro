@@ -1,4 +1,4 @@
-﻿---
+---
 import Layout from '../layouts/Layout.astro';
 import { url } from '../utils/url';
 
@@ -15,12 +15,32 @@ const emailJsConfig = {
     ? import.meta.env.PUBLIC_EMAILJS_TEST_TEMPLATE_ID
     : import.meta.env.PUBLIC_EMAILJS_TEMPLATE_ID,
 };
+
+const breadcrumbs = [{ name: '근로자 상담 신청', path: '/employee-consulting' }];
+
+const faq = [
+  {
+    q: '상담 비용이 있나요?',
+    a: '근로자 분 상담은 무료입니다. 이후 사건 진행 시 수임료를 받습니다.',
+  },
+  {
+    q: '5인 미만 사업장인데, 근로계약서를 꼭 써야 하나요?',
+    a: '네. 직원 수와 관계없이 근로계약서를 서면으로 작성하고 교부해야 합니다. 작성하지 않으면 500만원 이하의 벌금에 처할 수 있습니다.',
+  },
+  {
+    q: '퇴사한 지 2년이 지났는데 밀린 월급을 받을 수 있나요?',
+    a: '네. 임금은 3년 이내에 청구할 수 있고, 퇴사 후에도 노동청에 진정을 제기할 수 있습니다.',
+  },
+];
+
 ---
 
 <Layout
-  title="근로자 상담 신청"
-  description="하온 노동법률사무소 근로자 상담 신청 - 산재, 부당해고, 임금체불 등 근로자 권익 보호 전문 상담"
-  keywords="산재상담, 부당해고상담, 임금체불상담, 근로자상담, 노무사상담, 부산근로자상담"
+  title="근로자 노동법률 상담 신청 - 부산 노무사"
+  description="부산 노무사에게 부당해고·임금체불·퇴직금·대지급금·산재 상담을 온라인으로 신청하세요. 근로자 상담은 무료이며 영업일 기준 24시간 이내에 연락드립니다. 전화 0507-1328-1579"
+  keywords="근로자 상담 신청, 노동법률 상담, 부당해고 상담, 임금체불 상담, 산재 상담, 부산 노무사 상담"
+  breadcrumbs={breadcrumbs}
+  faq={faq}
 >
 
   <section class="bg-navy-900 text-white py-16">
@@ -272,20 +292,7 @@ const emailJsConfig = {
           <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
             <h3 class="font-bold text-navy-900 mb-5">자주 묻는 질문</h3>
             <div class="space-y-4" id="faq">
-              {[
-                {
-                  q: '상담 비용이 있나요?',
-                  a: '근로자 분 상담은 무료입니다. 이후 사건 진행 시 수임료를 받습니다.',
-                },
-                {
-                  q: '5인 미만 사업장인데, 근로계약서를 꼭 써야 하나요?',
-                  a: '네. 직원 수와 관계없이 근로계약서를 서면으로 작성하고 교부해야 합니다. 작성하지 않으면 500만원 이하의 벌금에 처할 수 있습니다.',
-                },
-                {
-                  q: '퇴사한 지 2년이 지났는데 밀린 월급을 받을 수 있나요?',
-                  a: '네. 임금은 3년 이내에 청구할 수 있고, 퇴사 후에도 노동청에 진정을 제기할 수 있습니다.',
-                },
-              ].map((faq, i) => (
+              {faq.map((faq, i) => (
                 <div class="border-b border-gray-100 pb-4 last:border-0 last:pb-0">
                   <button
                     class="w-full flex items-start justify-between text-left gap-2 text-sm font-semibold text-gray-800 faq-btn"
