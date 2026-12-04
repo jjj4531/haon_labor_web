@@ -49,9 +49,9 @@ const pageTitle = title === defaultTitle ? title : `${title} | 하온 노동법�
 const isPreviewDeploy = import.meta.env.BASE_URL !== '/';
 const robots = noindex || isPreviewDeploy ? 'noindex, nofollow' : 'index, follow, max-image-preview:large, max-snippet:-1';
 
-// Google 애널리틱스(GA4)는 Google 태그 컨테이너(GTM-NM4XSGX4)로 수집합니다.
+// Google 애널리틱스(GA4)는 Google 태그 컨테이너(GTM-NSKNP25X)로 수집합니다.
 // 운영 빌드에서만 넣어 로컬 개발·GitHub Pages 개발 배포 방문이 통계에 섞이지 않게 합니다.
-const GTM_ID = 'GTM-NM4XSGX4';
+const GTM_ID = 'GTM-NSKNP25X';
 const enableAnalytics = import.meta.env.PROD && !isPreviewDeploy;
 
 // base와 .html, 끝 슬래시를 제거한 정규 경로 (/, /company-overview, /guides/hearing-loss ...)
